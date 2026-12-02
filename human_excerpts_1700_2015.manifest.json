@@ -1,0 +1,90 @@
+{
+  "file": "human_excerpts_1700_2015.csv",
+  "rows": 100,
+  "rows_1700_1969": 50,
+  "rows_1970_2015": 50,
+  "words_min": 152,
+  "words_max": 245,
+  "rows_over_150_words": 100,
+  "distinct_topics": 21,
+  "distinct_sources": 86,
+  "max_rows_per_source": 3,
+  "columns": [
+    "id",
+    "author",
+    "source",
+    "url",
+    "year",
+    "topic",
+    "text_en",
+    "text_es",
+    "text_es_found",
+    "text_it",
+    "text_it_found",
+    "text_de",
+    "text_de_found",
+    "text_fr",
+    "text_fr_found",
+    "text_ru",
+    "text_ru_found",
+    "text_zh",
+    "text_zh_found",
+    "text_jp",
+    "text_jp_found",
+    "text_pt",
+    "text_pt_found"
+  ],
+  "translation_coverage": {
+    "es": {
+      "found": 22,
+      "found_pre_1970": 22,
+      "found_modern": 0,
+      "not_found": 78
+    },
+    "it": {
+      "found": 11,
+      "found_pre_1970": 11,
+      "found_modern": 0,
+      "not_found": 89
+    },
+    "de": {
+      "found": 10,
+      "found_pre_1970": 10,
+      "found_modern": 0,
+      "not_found": 90
+    },
+    "fr": {
+      "found": 25,
+      "found_pre_1970": 25,
+      "found_modern": 0,
+      "not_found": 75
+    },
+    "ru": {
+      "found": 9,
+      "found_pre_1970": 9,
+      "found_modern": 0,
+      "not_found": 91
+    },
+    "zh": {
+      "found": 5,
+      "found_pre_1970": 5,
+      "found_modern": 0,
+      "not_found": 95
+    },
+    "jp": {
+      "found": 6,
+      "found_pre_1970": 6,
+      "found_modern": 0,
+      "not_found": 94
+    },
+    "pt": {
+      "found": 15,
+      "found_pre_1970": 15,
+      "found_modern": 0,
+      "not_found": 85
+    }
+  },
+  "sha256": "66eaa00a45e0aa1dd0d1f5e4b0d2c6b17b4b002137468314ae5419acf8e17a7e",
+  "bytes": 1270882,
+  "english_verification": "verbatim substring check against live source, 100/100 PASS"
+}

@@ -1,0 +1,112 @@
+{
+  "file": "human_excerpts_1700_2015.csv",
+  "rows": 100,
+  "columns": [
+    "id",
+    "author",
+    "source",
+    "url",
+    "year",
+    "topic",
+    "text_en",
+    "text_es",
+    "text_es_found",
+    "text_it",
+    "text_it_found",
+    "text_de",
+    "text_de_found",
+    "text_fr",
+    "text_fr_found",
+    "text_ru",
+    "text_ru_found",
+    "text_zh",
+    "text_zh_found",
+    "text_jp",
+    "text_jp_found",
+    "text_pt",
+    "text_pt_found"
+  ],
+  "languages": [
+    "es",
+    "it",
+    "de",
+    "fr",
+    "ru",
+    "zh",
+    "jp",
+    "pt"
+  ],
+  "coverage": {
+    "es": {
+      "found": 22,
+      "found_pre_1970": 22,
+      "found_modern": 0,
+      "not_found": 78
+    },
+    "it": {
+      "found": 11,
+      "found_pre_1970": 11,
+      "found_modern": 0,
+      "not_found": 89
+    },
+    "de": {
+      "found": 10,
+      "found_pre_1970": 10,
+      "found_modern": 0,
+      "not_found": 90
+    },
+    "fr": {
+      "found": 25,
+      "found_pre_1970": 25,
+      "found_modern": 0,
+      "not_found": 75
+    },
+    "ru": {
+      "found": 9,
+      "found_pre_1970": 9,
+      "found_modern": 0,
+      "not_found": 91
+    },
+    "zh": {
+      "found": 5,
+      "found_pre_1970": 5,
+      "found_modern": 0,
+      "not_found": 95
+    },
+    "jp": {
+      "found": 6,
+      "found_pre_1970": 6,
+      "found_modern": 0,
+      "not_found": 94
+    },
+    "pt": {
+      "found": 15,
+      "found_pre_1970": 15,
+      "found_modern": 0,
+      "not_found": 85
+    }
+  },
+  "rows_with_all_8": 0,
+  "flag_columns": [
+    "text_es_found",
+    "text_it_found",
+    "text_de_found",
+    "text_fr_found",
+    "text_ru_found",
+    "text_zh_found",
+    "text_jp_found",
+    "text_pt_found"
+  ],
+  "flag_semantics": "true = published human translation found; false with text present = machine translation; false with the literal 'not_found' = unavailable",
+  "machine_translated": {
+    "es": 78,
+    "it": 89,
+    "de": 90,
+    "fr": 75,
+    "ru": 91,
+    "zh": 95,
+    "jp": 94,
+    "pt": 85
+  },
+  "sha256": "66eaa00a45e0aa1dd0d1f5e4b0d2c6b17b4b002137468314ae5419acf8e17a7e"
+}
