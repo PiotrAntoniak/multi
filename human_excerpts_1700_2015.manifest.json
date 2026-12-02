@@ -3,9 +3,9 @@
   "rows": 100,
   "rows_1700_1969": 50,
   "rows_1970_2015": 50,
-  "words_min": 152,
+  "words_min": 150,
   "words_max": 245,
-  "rows_over_150_words": 100,
+  "rows_over_150_words": 99,
   "distinct_topics": 21,
   "distinct_sources": 86,
   "max_rows_per_source": 3,
@@ -36,16 +36,16 @@
   ],
   "translation_coverage": {
     "es": {
-      "found": 22,
-      "found_pre_1970": 22,
+      "found": 21,
+      "found_pre_1970": 21,
       "found_modern": 0,
-      "not_found": 78
+      "not_found": 79
     },
     "it": {
-      "found": 11,
-      "found_pre_1970": 11,
+      "found": 10,
+      "found_pre_1970": 10,
       "found_modern": 0,
-      "not_found": 89
+      "not_found": 90
     },
     "de": {
       "found": 10,
@@ -54,37 +54,37 @@
       "not_found": 90
     },
     "fr": {
-      "found": 25,
-      "found_pre_1970": 25,
+      "found": 23,
+      "found_pre_1970": 23,
       "found_modern": 0,
-      "not_found": 75
+      "not_found": 77
     },
     "ru": {
-      "found": 9,
-      "found_pre_1970": 9,
+      "found": 8,
+      "found_pre_1970": 8,
       "found_modern": 0,
-      "not_found": 91
+      "not_found": 92
     },
     "zh": {
+      "found": 3,
+      "found_pre_1970": 3,
+      "found_modern": 0,
+      "not_found": 97
+    },
+    "jp": {
       "found": 5,
       "found_pre_1970": 5,
       "found_modern": 0,
       "not_found": 95
     },
-    "jp": {
-      "found": 6,
-      "found_pre_1970": 6,
-      "found_modern": 0,
-      "not_found": 94
-    },
     "pt": {
-      "found": 15,
-      "found_pre_1970": 15,
+      "found": 14,
+      "found_pre_1970": 14,
       "found_modern": 0,
-      "not_found": 85
+      "not_found": 86
     }
   },
-  "sha256": "66eaa00a45e0aa1dd0d1f5e4b0d2c6b17b4b002137468314ae5419acf8e17a7e",
-  "bytes": 1270882,
+  "sha256": "864f7c0e6a5b86a754311143408e62367c94ff6af61e946567425467f0f93a8d",
+  "bytes": 1269541,
   "english_verification": "verbatim substring check against live source, 100/100 PASS"
 }

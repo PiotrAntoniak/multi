@@ -38,16 +38,16 @@
   ],
   "coverage": {
     "es": {
-      "found": 22,
-      "found_pre_1970": 22,
+      "found": 21,
+      "found_pre_1970": 21,
       "found_modern": 0,
-      "not_found": 78
+      "not_found": 79
     },
     "it": {
-      "found": 11,
-      "found_pre_1970": 11,
+      "found": 10,
+      "found_pre_1970": 10,
       "found_modern": 0,
-      "not_found": 89
+      "not_found": 90
     },
     "de": {
       "found": 10,
@@ -56,34 +56,34 @@
       "not_found": 90
     },
     "fr": {
-      "found": 25,
-      "found_pre_1970": 25,
+      "found": 23,
+      "found_pre_1970": 23,
       "found_modern": 0,
-      "not_found": 75
+      "not_found": 77
     },
     "ru": {
-      "found": 9,
-      "found_pre_1970": 9,
+      "found": 8,
+      "found_pre_1970": 8,
       "found_modern": 0,
-      "not_found": 91
+      "not_found": 92
     },
     "zh": {
+      "found": 3,
+      "found_pre_1970": 3,
+      "found_modern": 0,
+      "not_found": 97
+    },
+    "jp": {
       "found": 5,
       "found_pre_1970": 5,
       "found_modern": 0,
       "not_found": 95
     },
-    "jp": {
-      "found": 6,
-      "found_pre_1970": 6,
-      "found_modern": 0,
-      "not_found": 94
-    },
     "pt": {
-      "found": 15,
-      "found_pre_1970": 15,
+      "found": 14,
+      "found_pre_1970": 14,
       "found_modern": 0,
-      "not_found": 85
+      "not_found": 86
     }
   },
   "rows_with_all_8": 0,
@@ -99,14 +99,14 @@
   ],
   "flag_semantics": "true = published human translation found; false with text present = machine translation; false with the literal 'not_found' = unavailable",
   "machine_translated": {
-    "es": 78,
-    "it": 89,
+    "es": 79,
+    "it": 90,
     "de": 90,
-    "fr": 75,
-    "ru": 91,
-    "zh": 95,
-    "jp": 94,
-    "pt": 85
+    "fr": 77,
+    "ru": 92,
+    "zh": 97,
+    "jp": 95,
+    "pt": 86
   },
-  "sha256": "66eaa00a45e0aa1dd0d1f5e4b0d2c6b17b4b002137468314ae5419acf8e17a7e"
+  "sha256": "864f7c0e6a5b86a754311143408e62367c94ff6af61e946567425467f0f93a8d"
 }
